@@ -7,6 +7,7 @@
     "packages/*"
   ],
   "scripts": {
+    "lint": "npm run lint --workspaces",
     "dev:web": "npm run dev -w apps/web",
     "dev:api": "npm run start:dev -w apps/api",
     "build": "npm run build --workspaces --if-present"
